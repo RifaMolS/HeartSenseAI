@@ -1,0 +1,88 @@
+<mxfile host="Electron" modified="2023-10-01T00:00:00Z" type="device">
+  <diagram id="act_ref" name="Activity Diagram">
+    <mxGraphModel dx="1800" dy="1400" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <mxCell id="c1" value="START" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="360" y="40" width="120" height="80" as="geometry" /></mxCell>
+        <mxCell id="c2" value="HEARTSENSE AI" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="340" y="160" width="160" height="60" as="geometry" /></mxCell>
+        <mxCell id="c3" value="LOGIN" style="rhombus;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="360" y="260" width="120" height="80" as="geometry" /></mxCell>
+        
+        <mxCell id="ea1" edge="1" parent="1" source="c1" target="c2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ea2" edge="1" parent="1" source="c2" target="c3"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <!-- Column 1: Admin -->
+        <mxCell id="ad1" value="ADMIN" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="380" width="160" height="60" as="geometry" /></mxCell>
+        <mxCell id="ad2" value="VIEW ALL DOCTORS" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="480" width="160" height="60" as="geometry" /></mxCell>
+        <mxCell id="ad3" value="VIEW ALL LABS" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="580" width="160" height="60" as="geometry" /></mxCell>
+        <mxCell id="ad4" value="APPROVE / REJECT DOCS &amp; LABS" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="680" width="160" height="60" as="geometry" /></mxCell>
+        <mxCell id="ad5" value="VIEW ALL PATIENTS" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="780" width="160" height="60" as="geometry" /></mxCell>
+        
+        <mxCell id="ead0" edge="1" parent="1" source="c3" target="ad1"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="120" y="300" /></Array></mxGeometry></mxCell>
+        <mxCell id="ead1" edge="1" parent="1" source="ad1" target="ad2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ead2" edge="1" parent="1" source="ad2" target="ad3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ead3" edge="1" parent="1" source="ad3" target="ad4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ead4" edge="1" parent="1" source="ad4" target="ad5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        
+        <!-- Column 2: Doctor -->
+        <mxCell id="do1" value="DOCTOR" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="240" y="380" width="160" height="60" as="geometry" /></mxCell>
+        <mxCell id="do2" value="SET TIME SLOTS" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="240" y="480" width="160" height="60" as="geometry" /></mxCell>
+        <mxCell id="do3" value="HANDLE APPOINTMENTS" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="240" y="580" width="160" height="60" as="geometry" /></mxCell>
+        <mxCell id="do4" value="RECORD SYMPTOMS" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="240" y="680" width="160" height="60" as="geometry" /></mxCell>
+        <mxCell id="do5" value="ORDER LAB TESTS" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="240" y="780" width="160" height="60" as="geometry" /></mxCell>
+        <mxCell id="do6" value="TRIGGER AI PREDICTION" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="240" y="880" width="160" height="60" as="geometry" /></mxCell>
+        <mxCell id="do7" value="SEND PRESCRIPTION" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="240" y="980" width="160" height="60" as="geometry" /></mxCell>
+        
+        <mxCell id="edo0" edge="1" parent="1" source="c3" target="do1"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="320" y="300" /></Array></mxGeometry></mxCell>
+        <mxCell id="edo1" edge="1" parent="1" source="do1" target="do2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="edo2" edge="1" parent="1" source="do2" target="do3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="edo3" edge="1" parent="1" source="do3" target="do4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="edo4" edge="1" parent="1" source="do4" target="do5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="edo5" edge="1" parent="1" source="do5" target="do6"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="edo6" edge="1" parent="1" source="do6" target="do7"><mxGeometry relative="1" as="geometry" /></mxCell>
+        
+        <!-- Column 3: Patient -->
+        <mxCell id="pa1" value="PATIENT" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="440" y="380" width="160" height="60" as="geometry" /></mxCell>
+        <mxCell id="pa2" value="UPDATE PROFILE" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="440" y="480" width="160" height="60" as="geometry" /></mxCell>
+        <mxCell id="pa3" value="BROWSE DOCTORS" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="440" y="580" width="160" height="60" as="geometry" /></mxCell>
+        <mxCell id="pa4" value="BOOK APPOINTMENT" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="440" y="680" width="160" height="60" as="geometry" /></mxCell>
+        <mxCell id="pa5" value="ATTEND CONSULTATION" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="440" y="780" width="160" height="60" as="geometry" /></mxCell>
+        <mxCell id="pa6" value="VIEW LAB TESTS" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="440" y="880" width="160" height="60" as="geometry" /></mxCell>
+        <mxCell id="pa7" value="VIEW PRESCRIPTIONS" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="440" y="980" width="160" height="60" as="geometry" /></mxCell>
+        
+        <mxCell id="epa0" edge="1" parent="1" source="c3" target="pa1"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="520" y="300" /></Array></mxGeometry></mxCell>
+        <mxCell id="epa1" edge="1" parent="1" source="pa1" target="pa2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="epa2" edge="1" parent="1" source="pa2" target="pa3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="epa3" edge="1" parent="1" source="pa3" target="pa4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="epa4" edge="1" parent="1" source="pa4" target="pa5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="epa5" edge="1" parent="1" source="pa5" target="pa6"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="epa6" edge="1" parent="1" source="pa6" target="pa7"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <!-- Column 4: Lab -->
+        <mxCell id="la1" value="LAB TECHNICIAN" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="640" y="380" width="160" height="60" as="geometry" /></mxCell>
+        <mxCell id="la2" value="VIEW LAB REQUESTS" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="640" y="480" width="160" height="60" as="geometry" /></mxCell>
+        <mxCell id="la3" value="CONDUCT TESTS" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="640" y="580" width="160" height="60" as="geometry" /></mxCell>
+        <mxCell id="la4" value="SUBMIT TEST RESULTS" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="640" y="680" width="160" height="60" as="geometry" /></mxCell>
+        
+        <mxCell id="ela0" edge="1" parent="1" source="c3" target="la1"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="720" y="300" /></Array></mxGeometry></mxCell>
+        <mxCell id="ela1" edge="1" parent="1" source="la1" target="la2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ela2" edge="1" parent="1" source="la2" target="la3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ela3" edge="1" parent="1" source="la3" target="la4"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <!-- Failed Path -->
+        <mxCell id="efail" value="Failed" style="edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="c3" target="stop"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="880" y="300" /><mxPoint x="880" y="1160" /></Array></mxGeometry></mxCell>
+        <mxCell id="esucc" value="Success" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1"><mxGeometry x="360" y="340" width="60" height="30" as="geometry" /></mxCell>
+        
+        <!-- STOP node -->
+        <mxCell id="stop" value="STOP" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="360" y="1120" width="120" height="80" as="geometry" /></mxCell>
+        
+        <mxCell id="ead10" edge="1" parent="1" source="ad5" target="stop"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="120" y="1160" /></Array></mxGeometry></mxCell>
+        <mxCell id="edo10" edge="1" parent="1" source="do7" target="stop"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="320" y="1160" /></Array></mxGeometry></mxCell>
+        <mxCell id="epa10" edge="1" parent="1" source="pa7" target="stop"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="520" y="1160" /></Array></mxGeometry></mxCell>
+        <mxCell id="ela10" edge="1" parent="1" source="la4" target="stop"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="720" y="1160" /></Array></mxGeometry></mxCell>
+
+     </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
